@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "littgame-lab"
+version = "0.1.0"
+description = "Exact small-scale simulation of Litt's game: finite-horizon win probabilities, autocorrelation, convex order, reversals (arXiv:2612.29309)"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["littgame_lab"]
